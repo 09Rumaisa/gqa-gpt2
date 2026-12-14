@@ -20,8 +20,17 @@ GPT-2 small, 12 heads. G = number of key/value groups (12 = MHA, 1 = MQA). Every
 | 1 (MQA) | 43.71 | +149% | 19,937 | 2.83× | 3 KiB |
 
 Original GPT-2 (no extra training) scores 29.95 on the same test set.
+## Dataset
 
-![Trade-off](figures/fig5_tradeoff.png)
+We use the [WikiText-103 Raw dataset](https://huggingface.co/datasets/Salesforce/wikitext),
+specifically the `wikitext-103-raw-v1` configuration.
+
+The dataset contains three splits:
+- Train: used for model uptraining.
+- Validation: used to monitor training progress.
+- Test: used for final perplexity evaluation.
+
+We tokenize the text using the GPT-2 tokenizer.
 
 **What the data supports**
 - KV-cache size falls exactly in proportion to G (checked analytically against the benchmark).
@@ -30,7 +39,7 @@ Original GPT-2 (no extra training) scores 29.95 on the same test set.
 - Mean-pooled conversion with no training is badly broken for every G < 12 (perplexity 700 to 1,300), but 20M tokens of uptraining recovers most of the loss.
 - At this small budget, GQA does **not** match MHA quality: G = 6 is still 21% worse than the control. The paper's "close to MHA" result was measured on a much larger model with far more uptraining, so these results neither confirm nor contradict it.
 
-Full discussion and caveats are in [REPORT.md](REPORT.md).
+
 
 ## Repository layout
 
