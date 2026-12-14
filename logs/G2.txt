@@ -1,0 +1,17 @@
+train tokens: 119721129
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  59%|#####9    | 88/148 [00:00<00:00, 779.14it/s]Loading weights: 100%|##########| 148/148 [00:00<00:00, 617.32it/s]
+step 0/610  tokens 0.0M  train_loss nan  val_ppl 1017.35  elapsed 0.0 min
+step 50/610  tokens 1.6M  train_loss 4.796  val_ppl 126.30  elapsed 1.1 min
+step 100/610  tokens 3.3M  train_loss 4.325  val_ppl 71.80  elapsed 2.1 min
+step 150/610  tokens 4.9M  train_loss 3.966  val_ppl 53.43  elapsed 3.1 min
+step 200/610  tokens 6.6M  train_loss 3.845  val_ppl 45.23  elapsed 4.1 min
+step 250/610  tokens 8.2M  train_loss 3.763  val_ppl 41.00  elapsed 5.1 min
+step 300/610  tokens 9.8M  train_loss 3.730  val_ppl 37.94  elapsed 6.1 min
+step 350/610  tokens 11.5M  train_loss 3.508  val_ppl 35.93  elapsed 7.1 min
+step 400/610  tokens 13.1M  train_loss 3.529  val_ppl 34.53  elapsed 8.2 min
+step 450/610  tokens 14.7M  train_loss 3.479  val_ppl 33.58  elapsed 9.2 min
+step 500/610  tokens 16.4M  train_loss 3.430  val_ppl 32.95  elapsed 10.2 min
+step 550/610  tokens 18.0M  train_loss 3.507  val_ppl 32.54  elapsed 11.2 min
+step 600/610  tokens 19.7M  train_loss 3.436  val_ppl 32.24  elapsed 12.2 min
+step 610/610  tokens 20.0M  train_loss 3.449  val_ppl 32.19  elapsed 12.4 min
+FINAL G2_mean_20M: test perplexity 31.60
