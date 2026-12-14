@@ -102,4 +102,4 @@ If you run out of GPU memory during uptraining, add `--micro_bs 2`.
 
 ## Author
 
-[Your Name] — NLP course project. Code and results are released under the MIT license.
+Rumaisa Siddiqa, Syeda Masooma Shah — NLP course project. Code and results are released under the MIT license.
